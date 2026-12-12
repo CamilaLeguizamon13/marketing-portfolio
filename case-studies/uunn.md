@@ -1,21 +1,40 @@
-# UUNN Strategic Marketing Campaign
+# UUNN — Retention programme
 
-## Overview
-The UUNN strategic marketing campaign was launched in September 2024 and ran until December 2024. The campaign aimed to enhance brand awareness, drive customer engagement, and increase sales conversions.
+*Retention & CRM · UUNN*
 
-## Objectives
-- Increase brand awareness among target demographics by 30%.
-- Achieve a 20% growth in customer engagement on digital platforms.
-- Generate a 15% increase in sales conversions during the campaign period.
+![UUNN retention programme](../assets/uunn-cover.png)
 
-## Metrics
-- Website traffic analytics before and after the campaign.
-- Social media engagement rates (likes, shares, comments) during the campaign.
-- Conversion rates from targeted ad campaigns.
+**+20%** customer retention, against a 15% goal.
 
-## Skills Used
-- Digital Marketing Strategy
-- Data Analysis & Reporting
-- Content Creation
-- Social Media Management
-- SEO & SEM Strategies
+📑 **[View the full case study presentation (PDF)](../decks/uunn-case-study.pdf)**
+
+## The challenge
+UUNN wanted to strengthen customer retention and grow its loyalty programme, using CRM, email and analytics to stay relevant to existing customers.
+
+### Objectives
+- Raise customer retention by 15% over 6 months
+- Increase loyalty programme sign-ups
+
+## Strategy and execution
+- **CRM and lifecycle:** Built customer journeys and segments in the CRM to reach people at the right moment.
+- **Email and creative writing:** Wrote lifecycle and loyalty emails that gave customers a reason to return.
+- **Marketing analytics:** Tracked retention and sign-ups in dashboards to optimise the programme.
+
+**Tools:** HubSpot · Mailchimp · Tableau
+
+## Results
+![Results chart](../assets/uunn-results.png)
+
+| Result | Metric |
+|---|---|
+| **+20%** | customer retention |
+| **+15%** | target beaten |
+| **+35%** | loyalty sign-ups |
+
+## What I learned
+- Retention grows when every message has a clear purpose
+- Segmenting customers makes lifecycle emails feel personal
+- Dashboards keep a programme honest and improving
+
+---
+[← Back to portfolio](../README.md) · [Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/)

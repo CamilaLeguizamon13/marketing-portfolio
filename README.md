@@ -1,96 +1,87 @@
+<p align="center"><img src="assets/banner.png" width="100%" alt="Camila Leguizamon, Marketing & Commercial Director"></p>
+
+<p align="center">
+<a href="https://camilaleguizamon13.github.io/marketing-portfolio/"><b>🌐 Visit my website</b></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/camila-leguizamon-476a85248"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="mailto:maca.103@hotmail.com"><b>maca.103@hotmail.com</b></a>
+</p>
+
 # Marketing Portfolio
 
-## Overview
-Welcome to my Marketing Portfolio! This repository showcases four case studies that highlight my skills, tools, and the measurable success I have achieved in various marketing campaigns.
+I'm Camila, a Marketing & Commercial Director with First-Class Honours from **LSE** and **Bayes Business School**, and experience at **GWI**, **BlackRock** and **Apple** in London. I turn audience insight into brand strategy and campaigns that beat their targets.
 
-### Table of Contents
-- [Case Studies](#case-studies)
-  - [1. Relentless Records (Sony Music UK)](#1-relentless-records-sony-music-uk)
-  - [2. Columbia Records Harry Styles Campaign](#2-columbia-records-harry-styles-campaign)
-  - [3. House of Cinn Rebranding](#3-house-of-cinn-rebranding)
-  - [4. UUNN Strategic Campaign](#4-uunn-strategic-campaign)
-- [Skills and Tools](#skills-and-tools)
-- [Contact Information](#contact-information)
+| | |
+|---|---|
+| 🎓 **2** First-Class degrees | LSE (BSc) and Bayes (MSc) |
+| 🏢 **3** global brands in London | GWI, BlackRock, Apple |
+| 📈 **19** months to Director | Sherleg Laboratories, medical devices |
+| 🇬🇧 **8** years in London | Studying, working, living |
 
-## Case Studies
+## Case studies
 
-### 1. Relentless Records (Sony Music UK)
-#### Overview
-A strategic campaign to boost visibility and increase streaming numbers for new music releases.
+### [Relentless Records — streaming campaign](case-studies/relentless-records.md)
+*Music marketing · Sony Music UK course project*
 
-#### Objectives
-- Increase Spotify streams by 30% in Q1 2026.
-- Enhance social media engagement by fostering community.
+<a href="case-studies/relentless-records.md"><img src="assets/relentless-records-cover.png" width="100%" alt="Relentless Records streaming campaign"></a>
 
-#### Metrics
-- Spotify streams increased from 500,000 to 650,000.
-- Social media followers grew by 25%.
-- Engagement rate improved by 40%.
+A release campaign to grow streaming and build a community around new music. **+30%** Spotify streams, from 500k to 650k.
 
-#### Skills and Tools Used
-- Skills: Data Analysis, Social Media Marketing, Content Creation
-- Tools: Google Analytics, Hootsuite, Adobe Creative Suite
+[Read the case study](case-studies/relentless-records.md) · [View the presentation (PDF)](decks/relentless-records-case-study.pdf)
 
 ---
 
-### 2. Columbia Records Harry Styles Campaign
-#### Overview
-A comprehensive marketing campaign designed to promote Harry Styles' latest album.
+### [The album — pre-order campaign](case-studies/columbia-records-harry-styles.md)
+*Influencer marketing · Columbia Records project*
 
-#### Objectives
-- Drive pre-orders to exceed 100,000 copies within the first month.
-- Create buzz through strategic influencer partnerships.
+<a href="case-studies/columbia-records-harry-styles.md"><img src="assets/columbia-records-cover.png" width="100%" alt="The album pre-order campaign"></a>
 
-#### Metrics
-- Pre-orders reached 120,000 copies.
-- Influencer engagement yielded 10 million impressions on social media.
+Influencer partnerships and creative strategy to drive first-month pre-orders for a Harry Styles album release. **120k** pre-orders in month one, against a 100k goal.
 
-#### Skills and Tools Used
-- Skills: Influencer Marketing, Project Management, Creative Strategy
-- Tools: Asana, Canva, Sprout Social
+[Read the case study](case-studies/columbia-records-harry-styles.md) · [View the presentation (PDF)](decks/columbia-records-case-study.pdf)
 
 ---
 
-### 3. House of Cinn Rebranding
-#### Overview
-Revamping the brand identity of House of Cinn to attract a younger audience.
+### [House of Cinn — rebrand](case-studies/house-of-cinn.md)
+*Brand identity · House of Cinn*
 
-#### Objectives
-- Refresh the brand's visual identity and messaging.
-- Increase website traffic by 50% in 3 months.
+<a href="case-studies/house-of-cinn.md"><img src="assets/house-of-cinn-cover.png" width="100%" alt="House of Cinn rebrand"></a>
 
-#### Metrics
-- Website traffic increased from 20,000 to 30,000 visits per month.
-- Positive consumer feedback improved by 70%.
+A brand identity refresh to attract a younger audience. **+50%** monthly website visits, from 20k to 30k.
 
-#### Skills and Tools Used
-- Skills: Branding, Graphic Design, SEO
-- Tools: Figma, SEMrush, WordPress
+[Read the case study](case-studies/house-of-cinn.md) · [View the presentation (PDF)](decks/house-of-cinn-case-study.pdf)
 
 ---
 
-### 4. UUNN Strategic Campaign
-#### Overview
-A strategic marketing initiative designed to improve customer retention and engagement.
+### [UUNN — retention programme](case-studies/uunn.md)
+*Retention & CRM · UUNN*
 
-#### Objectives
-- Enhance customer retention rates by 15% over 6 months.
-- Increase loyalty program sign-ups.
+<a href="case-studies/uunn.md"><img src="assets/uunn-cover.png" width="100%" alt="UUNN retention programme"></a>
 
-#### Metrics
-- Customer retention rate improved by 20%.
-- Loyalty program sign-ups grew by 35%.
+A lifecycle and loyalty programme to keep customers engaged for longer. **+20%** customer retention, against a 15% goal.
 
-#### Skills and Tools Used
-- Skills: Customer Relationship Management, Creative Writing, Marketing Analytics
-- Tools: HubSpot, Mailchimp, Tableau
+[Read the case study](case-studies/uunn.md) · [View the presentation (PDF)](decks/uunn-case-study.pdf)
 
 ---
 
-## Skills and Tools
-- **Skills**: Strategic Planning, Analytics, Creative Marketing, Project Management
-- **Tools**: Google Analytics, Hootsuite, Adobe Creative Suite, Asana, Canva, Sprout Social, Figma, SEMrush, WordPress, HubSpot, Mailchimp, Tableau
+## Skills and tools
 
-## Contact Information
-For inquiries or collaborations, please reach out to me at maca.103hotmail.com.# marketing-portfolio
-Professional marketing portfolio showcasing campaigns and case studies
+**Expertise:** Brand strategy · Go-to-market and product marketing · Customer lifecycle and CRM · Audience insight and segmentation · Influencer and content strategy · B2B and healthcare marketing · Project management
+
+**Tools:** Google Analytics 4 · Google Ads · Meta Ads Manager · HubSpot · Mailchimp · ForceManager CRM · Tableau · Excel · SEMrush · Figma · Adobe Creative Suite · Canva · Hootsuite · Sprout Social · Asana · WordPress
+
+## Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| Marketing & Commercial Director | Sherleg Laboratories · Bogotá | 2025 – now |
+| Brand & Customer Experience Specialist | Apple · London | 2024 – 2025 |
+| B2B Marketing Strategist | BlackRock · London | 2024 |
+| Brand & Audience Analyst | GWI · London | 2022 – 2024 |
+| Brand & Digital Intern | Accounted · London | 2023 |
+| Social Media & Campaigns Assistant | Triple Connect · London | 2022 |
+
+## Contact
+
+Open to marketing roles in London: brand, product, customer and growth.
+
+🌐 [camilaleguizamon13.github.io/marketing-portfolio](https://camilaleguizamon13.github.io/marketing-portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/camila-leguizamon-476a85248) · ✉️ maca.103@hotmail.com

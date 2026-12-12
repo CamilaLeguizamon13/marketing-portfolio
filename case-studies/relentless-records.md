@@ -1,29 +1,40 @@
-# Case Study: Sony Music UK Course Experience
+# Relentless Records — Streaming campaign
 
-## Overview
-The Sony Music UK course provided an in-depth insight into the operations of one of the largest music companies in the world. It encompassed various aspects of the music industry, including marketing strategies, artist management, digital distribution, and data analytics.
+*Music marketing · Sony Music UK course project*
 
-## Course Experience
-During the course, participants engaged in a combination of lectures, workshops, and practical projects. Industry professionals shared their experiences and knowledge, offering valuable real-world context to the theoretical knowledge imparted during the sessions.
+![Relentless Records streaming campaign](../assets/relentless-records-cover.png)
 
-### Key Components of the Course:
-- **Lectures**: Covering topics such as music marketing, brand partnerships, and revenue streams.
-- **Workshops**: Hands-on sessions focused on developing marketing campaigns and promotional materials for artists.
-- **Guest Speakers**: Insights from successful artists, producers, and executives in the music industry.
-- **Networking Opportunities**: Interactions with industry professionals and fellow participants to build connections.
+**+30%** Spotify streams, from 500k to 650k.
 
-## Outcomes
-By the end of the course, participants were able to:
-- Develop comprehensive marketing strategies for music releases.
-- Understand the dynamics of artist management and promotion.
-- Analyze market trends and consumer behavior within the music landscape.
-- Navigate digital platforms for music distribution and promotion.
+📑 **[View the full case study presentation (PDF)](../decks/relentless-records-case-study.pdf)**
 
-## Skills Gained
-Participants walked away with a range of skills that are critical for a successful career in the music industry, including:
-- **Strategic Marketing**: Ability to create effective marketing plans tailored to specific artist needs.
-- **Analytical Skills**: Proficiency in using data to inform marketing decisions and assess campaign effectiveness.
-- **Creative Thinking**: Skills to generate innovative ideas for artist promotions and branding.
-- **Networking Skills**: Building relationships within the industry which are essential for career development.
+## The challenge
+Developed during the Sony Music UK course, where I worked on marketing strategy for music releases alongside industry professionals, covering campaigns, artist promotion, digital distribution and data analytics.
 
-This course not only equipped participants with theoretical knowledge but also practical skills and industry insights that will serve them in their future careers within the music industry.
+### Objectives
+- Increase Spotify streams by 30% in Q1 2026
+- Build a community through social media engagement
+
+## Strategy and execution
+- **Data analysis:** Used listening and audience data to decide which fans, platforms and moments to target.
+- **Social media marketing:** Ran community-led social content designed to turn listeners into followers.
+- **Content creation:** Produced release assets and promotional content across platforms.
+
+**Tools:** Google Analytics · Hootsuite · Adobe Creative Suite
+
+## Results
+![Results chart](../assets/relentless-records-results.png)
+
+| Result | Metric |
+|---|---|
+| **500k → 650k** | Spotify streams |
+| **+25%** | social followers |
+| **+40%** | engagement rate |
+
+## What I learned
+- How to build a marketing plan around an artist and a release
+- Using data to make and measure marketing decisions
+- Creative ideas for artist promotion and branding
+
+---
+[← Back to portfolio](../README.md) · [Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/)
