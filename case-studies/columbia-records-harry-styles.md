@@ -4,7 +4,7 @@
 
 ![The album pre-order campaign](../assets/columbia-records-cover.png)
 
-**120k** pre-orders in month one, against a 100k goal.
+> **120k** pre-orders in month one, against a 100k goal.
 
 📑 **[View the full case study presentation (PDF)](../decks/columbia-records-case-study.pdf)**
 
@@ -25,7 +25,7 @@ A campaign to promote a major album release, built around creators who could rea
 ## Results
 ![Results chart](../assets/columbia-records-results.png)
 
-| Result | Metric |
+| Result | What it means |
 |---|---|
 | **120k** | pre-orders |
 | **120%** | of target |
@@ -37,4 +37,4 @@ A campaign to promote a major album release, built around creators who could rea
 - Tight project management makes a launch window count
 
 ---
-[← Back to portfolio](../README.md) · [Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/)
+[← Back to portfolio](../README.md) · [🌐 Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/camila-leguizamon-476a85248)

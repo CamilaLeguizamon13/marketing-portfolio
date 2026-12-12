@@ -4,7 +4,7 @@
 
 ![House of Cinn rebrand](../assets/house-of-cinn-cover.png)
 
-**+50%** monthly website visits, from 20k to 30k.
+> **+50%** monthly website visits, from 20k to 30k.
 
 📑 **[View the full case study presentation (PDF)](../decks/house-of-cinn-case-study.pdf)**
 
@@ -25,7 +25,7 @@ House of Cinn needed to modernise its image and messaging to connect with a youn
 ## Results
 ![Results chart](../assets/house-of-cinn-results.png)
 
-| Result | Metric |
+| Result | What it means |
 |---|---|
 | **20k → 30k** | monthly website visits |
 | **+50%** | traffic in 3 months |
@@ -37,4 +37,4 @@ House of Cinn needed to modernise its image and messaging to connect with a youn
 - SEO turns a new brand into measurable traffic
 
 ---
-[← Back to portfolio](../README.md) · [Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/)
+[← Back to portfolio](../README.md) · [🌐 Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/camila-leguizamon-476a85248)

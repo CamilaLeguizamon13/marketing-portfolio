@@ -4,7 +4,7 @@
 
 ![UUNN retention programme](../assets/uunn-cover.png)
 
-**+20%** customer retention, against a 15% goal.
+> **+20%** customer retention, against a 15% goal.
 
 📑 **[View the full case study presentation (PDF)](../decks/uunn-case-study.pdf)**
 
@@ -25,7 +25,7 @@ UUNN wanted to strengthen customer retention and grow its loyalty programme, usi
 ## Results
 ![Results chart](../assets/uunn-results.png)
 
-| Result | Metric |
+| Result | What it means |
 |---|---|
 | **+20%** | customer retention |
 | **+15%** | target beaten |
@@ -37,4 +37,4 @@ UUNN wanted to strengthen customer retention and grow its loyalty programme, usi
 - Dashboards keep a programme honest and improving
 
 ---
-[← Back to portfolio](../README.md) · [Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/)
+[← Back to portfolio](../README.md) · [🌐 Visit my website](https://camilaleguizamon13.github.io/marketing-portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/camila-leguizamon-476a85248)
