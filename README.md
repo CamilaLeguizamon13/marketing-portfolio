@@ -11,9 +11,7 @@
 
 I'm Camila, a **Marketing & Commercial Director** trained in London, with First-Class Honours from **LSE** and **Bayes Business School** and experience at **GWI**, **BlackRock** and **Apple**. I turn audience insight into brand strategy and campaigns that beat their targets, and today I lead marketing and commercial strategy for a medical devices company.
 
-| 🎓 **2** | 🏢 **3** | 📈 **19** | 🇬🇧 **8** |
-|:---:|:---:|:---:|:---:|
-| First-Class degrees<br><sub>LSE · Bayes</sub> | Global brands in London<br><sub>GWI · BlackRock · Apple</sub> | Months to Director<br><sub>Sherleg Laboratories</sub> | Years in London<br><sub>Studying and working</sub> |
+<p align="center"><img src="assets/key-numbers.png" width="100%" alt="2 First-Class degrees, 3 global brands in London, 19 months to Director, 8 years in London"></p>
 
 ## Featured: my current role
 
