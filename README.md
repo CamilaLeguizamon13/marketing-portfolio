@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" width="100%" alt="Camila Leguizamon, Marketing & Commercial Director"></p>
+<p align="center"><img src="assets/banner-2026.png" width="100%" alt="Camila Leguizamon, Marketing & Commercial Director"></p>
 
 <p align="center">
 <a href="https://camilaleguizamon13.github.io/marketing-portfolio/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
