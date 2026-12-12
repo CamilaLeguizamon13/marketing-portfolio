@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner-2026.png" width="100%" alt="Camila Leguizamon, Marketing & Commercial Director"></p>
+<p align="center"><img src="assets/banner-portfolio.png" width="100%" alt="Camila Leguizamon, Marketing & Commercial Director"></p>
 
 <p align="center">
 <a href="https://camilaleguizamon13.github.io/marketing-portfolio/"><b>🌐 Website</b></a> &nbsp;·&nbsp;
@@ -11,11 +11,11 @@
 
 I'm Camila, a **Marketing & Commercial Director** trained in London, with First-Class Honours from **LSE** and **Bayes Business School** and experience at **GWI**, **BlackRock** and **Apple**. I turn audience insight into brand strategy and campaigns that beat their targets, and today I lead marketing and commercial strategy for a medical devices company.
 
-<p align="center"><img src="assets/key-numbers.png" width="100%" alt="2 First-Class degrees, 3 global brands in London, 19 months to Director, 8 years in London"></p>
+<p align="center"><img src="assets/key-numbers-portfolio.png" width="100%" alt="2 First-Class degrees, 3 global brands in London, 19 months to Director, 8 years in London"></p>
 
 ## Featured: my current role
 
-<a href="case-studies/sherleg-medtech.md"><img src="assets/sherleg-cover.png" width="100%" alt="Sherleg MedTech growth"></a>
+<a href="case-studies/sherleg-medtech.md"><img src="assets/sherleg-medtech-cover.png" width="100%" alt="Sherleg MedTech growth"></a>
 
 ### [Sherleg — MedTech growth](case-studies/sherleg-medtech.md)
 Leading marketing and commercial strategy for a Colombian medical devices manufacturer. I run tenders and procurement, the CRM and commercial reporting, and sales enablement for hospitals, clinics and public institutions. **Promoted from Marketing Assistant to Marketing & Commercial Director in 19 months.**

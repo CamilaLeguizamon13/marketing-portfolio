@@ -2,7 +2,7 @@
 
 *Healthcare B2B · Sherleg Laboratories · current role*
 
-![Sherleg MedTech growth](../assets/sherleg-cover.png)
+![Sherleg MedTech growth](../assets/sherleg-medtech-cover.png)
 
 > **19** months from Marketing Assistant to Marketing & Commercial Director.
 
@@ -23,7 +23,7 @@ Sherleg Laboratories manufactures and distributes medical-surgical supplies, wou
 **Tools:** ForceManager CRM · Excel · PowerPoint · AppSheet
 
 ## Results
-![Results chart](../assets/sherleg-results.png)
+![Results chart](../assets/sherleg-medtech-results.png)
 
 | Result | What it means |
 |---|---|
